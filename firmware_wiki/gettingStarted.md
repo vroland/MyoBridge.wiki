@@ -1,6 +1,6 @@
-# Getting Started {#gettingStarted}
+# Getting Started
 
-![MyoBridge Firmware](../images/mblogo_256.png "MyoBridge Firmware")
+![MyoBridge Firmware](../images/mblogo_256.png)
 
 This section describes how to use the MyoBridge Firmware with a HM-11 module.
 For other devices using a TI CC2541 / CC2540 BLE SoC, pin layouts, etc will
