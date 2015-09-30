@@ -1,3 +1,6 @@
+
+![MyoBridge Concept](images/wiki/mbconcept.png)
+
 # Getting Started
 
 ![MyoBridge Firmware](images/mblogo_256.png)
