@@ -11,7 +11,8 @@ You can also visit the more extensive source code documentations:
 
 # Concept of MyoBridge
 
-![MyoBridge Concept](images/wiki/mbconcept.png)
+
+[MyoBridge Concept](images/wiki/mbconcept.png)
 
 The Myo Gesture Control Armband features gesture recognition, motion tracking and muscular activity measurement. 
 This data is very useful in various applications, since sensor data and events are sent wirelessly through a Bluetooth Low Energy
