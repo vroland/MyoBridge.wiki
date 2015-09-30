@@ -1,5 +1,5 @@
 # Welcome
-
+![](https://raw.githubusercontent.com/wiki/vroland/MyoBridge/images/wiki/mbconcept.png)
 Welcome to the MyoBridge wiki! This wiki has two main parts:
 
  * [The MyoBridge Firmware wiki](Concept)
