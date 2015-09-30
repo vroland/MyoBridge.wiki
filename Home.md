@@ -1,5 +1,5 @@
 # Welcome
-![](https://raw.githubusercontent.com/wiki/vroland/MyoBridge/images/wiki/mbconcept.png)
+
 Welcome to the MyoBridge wiki! This wiki has two main parts:
 
  * [The MyoBridge Firmware wiki](Concept)
@@ -9,7 +9,7 @@ You can also visit the more extensive source code documentations:
  * [MyoBridge Firmware Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/myobridge_firmware/Documentation/html/index.html)
  * [MyoBridge Arduino Library Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/Arduino/libraries/MyoBridge/Documentation/html/index.html)
 
-[MyoBridge Concept](images/wiki/mbconcept.png)
+[MyoBridge Concept](./images/wiki/mbconcept.png)
 
 # Concept of MyoBridge
 
