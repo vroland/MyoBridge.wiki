@@ -1,6 +1,6 @@
 # Getting Started
 
-![MyoBridge Firmware](../images/mblogo_256.png)
+![MyoBridge Firmware](images/mblogo_256.png)
 
 This section describes how to use the MyoBridge Firmware with a HM-11 module.
 For other devices using a TI CC2541 / CC2540 BLE SoC, pin layouts, etc will
@@ -20,7 +20,7 @@ Things you need:
 
 This image shows the necessary pins you have to have access to in order to use the module:
 
-![HM-11 Wiring](../images/wiki/wiring.jpg)
+![HM-11 Wiring](images/wiki/wiring.jpg)
 
 Also refer to the [HM-11 Datasheet](http://txyz.info/b10n1c/datasheets/hm-11_bluetooth40_en.pdf) or 
 nickswalkers page showing the HM-10 pinout [(https://github.com/nickswalker/ble-dev-kit/wiki/HM-10-Pinout)](https://github.com/nickswalker/ble-dev-kit/wiki/HM-10-Pinout).
@@ -30,7 +30,7 @@ nickswalkers page showing the HM-10 pinout [(https://github.com/nickswalker/ble-
 Connect the soldered wires to the cc debugger as discribed in the [CC Debugger User's Guide] (http://www.ti.com/lit/ug/swru197h/swru197h.pdf) on page 8.
 Here is an image showing this for the HM-10 (image from http://hackersome.com/p/rampadc/cc2540-hidKbdM](http://hackersome.com/p/rampadc/cc2540-hidKbdM) ):
 
-![] (../images/wiki/cc_debug_wire.png)
+![] (images/wiki/cc_debug_wire.png)
 
 After a reset the CC Debugger LED should be green. Your can now proceed flashing the firmware.
 
@@ -57,5 +57,5 @@ Now you have to connect the HM-11/MyoBridge Module to your Arduino. You need to 
 
 The hardware setup should look like this (The HM-11 IC is pinwise equivalent to the back side of the real module, with the antenna facing upwards):
 
- ![] (../images/wiki/simple_hw_setup.png)
+ ![] (images/wiki/simple_hw_setup.png)
  
