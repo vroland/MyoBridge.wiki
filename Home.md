@@ -5,4 +5,4 @@ Welcome to the MyoBridge wiki! This wiki has two main parts:
 
 You can also visit the more extensive source code documentations:
  * [MyoBridge Firmware Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/myobridge_firmware/Documentation/html/index.html)
- * [MyoBridge Arduino Library Source Documentation(https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/Arduino/libraries/MyoBridge/Documentation/html/index.html)
+ * [MyoBridge Arduino Library Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/Arduino/libraries/MyoBridge/Documentation/html/index.html)
