@@ -9,10 +9,9 @@ You can also visit the more extensive source code documentations:
  * [MyoBridge Firmware Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/myobridge_firmware/Documentation/html/index.html)
  * [MyoBridge Arduino Library Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/Arduino/libraries/MyoBridge/Documentation/html/index.html)
 
-# Concept of MyoBridge
-
-
 ![MyoBridge Concept](images/wiki/mbconcept.png)
+
+# Concept of MyoBridge
 
 The Myo Gesture Control Armband features gesture recognition, motion tracking and muscular activity measurement. 
 This data is very useful in various applications, since sensor data and events are sent wirelessly through a Bluetooth Low Energy
