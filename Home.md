@@ -30,4 +30,4 @@ a simple two-wire serial connection, while the HM-11 module connects directly to
 **When using the Arduino library, you can easily read data from the Myo, without the need of any intermediate
 PC or phone.**
 
-You want to use the MyoBridge Firmware? [Get Started!](@ref gettingStarted)
+You want to use the MyoBridge Firmware? [Get Started!](Getting Started with MyoBridge Firmware)
