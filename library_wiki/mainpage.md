@@ -15,7 +15,7 @@ Set up your MyoBridge module as described in the MyoBridge Firmware wiki. For us
  
 The library examples use a software serial connection with this setup:
 
-![](../images/simple_hw_setup_bb.png)
+![](images/simple_hw_setup_bb.png)
 
 ## Load an Example Sketch
 
