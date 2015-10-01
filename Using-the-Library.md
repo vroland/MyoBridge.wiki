@@ -10,7 +10,8 @@ Establishing a connection to the Myo Armband via the Bluetooth module is a criti
 you can set a callback function that provides information about the current state during connection. Supply this function as parameter to `begin()`:
 
 ```
-//a function to inform us about the current state and the progess of the connection to the Myo.
+//a function to inform us about the current state 
+// and the progess of the connection to the Myo.
 void printConnectionStatus(MyoConnectionStatus status) {
 	
 	//print the status constant as string
