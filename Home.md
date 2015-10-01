@@ -2,7 +2,7 @@
 
 Welcome to the MyoBridge wiki! This wiki has two main parts:
 
- * [The MyoBridge Firmware wiki](Concept)
+ * [The MyoBridge Firmware wiki](Getting Started with MyoBridge Firmware)
  * [The MyoBridge Arduino Library wiki](Getting Started with MyoBridge Library)
 
 You can also visit the more extensive source code documentations:
