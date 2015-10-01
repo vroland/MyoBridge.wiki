@@ -1,4 +1,6 @@
-[[Home]]
+**[[Home]]**
+
+----------------------------------
 
 [[Getting Started with MyoBridge Firmware]]
 
@@ -6,6 +8,7 @@
 
 [[Using the Library]]
 
+------------------------------
 
 [[How the Firmware Works]]
 
