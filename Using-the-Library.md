@@ -9,7 +9,7 @@ For a documentation of the complete library API please use the source documentat
 Establishing a connection to the Myo Armband via the Bluetooth module is a critical step for any application using the library. If you need more information about what is currently going on or where a problem might occur,
 you can set a callback function that provides information about the current state during connection. Supply this function as parameter to `begin()`:
 
-```
+```Arduino
 //a function to inform us about the current state 
 // and the progess of the connection to the Myo.
 void printConnectionStatus(MyoConnectionStatus status) {
