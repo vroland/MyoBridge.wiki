@@ -2,7 +2,7 @@
 
 Welcome to the MyoBridge wiki! This wiki has two main parts:
 
- * [The MyoBridge Firmware wiki](Concept)
+ * [The MyoBridge Firmware wiki](Getting Started with MyoBridge Firmware)
  * [The MyoBridge Arduino Library wiki](Getting Started with MyoBridge Library)
 
 You can also visit the more extensive source code documentations:
@@ -11,7 +11,7 @@ You can also visit the more extensive source code documentations:
 
 # Concept of MyoBridge
 
-![MyoBridge Concept](images/wiki/mbconcept.png)
+![MyoBridge Concept](https://raw.githubusercontent.com/wiki/vroland/MyoBridge/images/wiki/mbconcept.png)
 
 The Myo Gesture Control Armband features gesture recognition, motion tracking and muscular activity measurement. 
 This data is very useful in various applications, since sensor data and events are sent wirelessly through a Bluetooth Low Energy
@@ -30,4 +30,4 @@ a simple two-wire serial connection, while the HM-11 module connects directly to
 **When using the Arduino library, you can easily read data from the Myo, without the need of any intermediate
 PC or phone.**
 
-You want to use the MyoBridge Firmware? [Get Started!](@ref gettingStarted)
+You want to use the MyoBridge Firmware? [Get Started!](Getting Started with MyoBridge Firmware)
