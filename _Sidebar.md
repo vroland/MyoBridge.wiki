@@ -2,14 +2,14 @@
 
 ----------------------------------
 
-[[Getting Started with MyoBridge Firmware]]
+**[[Getting Started with MyoBridge Firmware]]**
 
-[[Getting Started with MyoBridge Library]]
+**[[Getting Started with MyoBridge Library]]**
 
-[[Using the Library]]
+**[[Using the Library]]**
 
 ------------------------------
 
-[[How the Firmware Works]]
+**[[How the Firmware Works]]**
 
-[[Serial Protocol]]
+**[[Serial Protocol]]**
