@@ -13,6 +13,10 @@ Instead, commands, responses and data are packed into packages. Each packages st
 P<5>HELLOE
 ```
 
+This allows both sides to check if the transmitted packet has the specified length and only process valid packages. 
+
+**The serial connection operates with a baud rate of 115200, so it can keep up with Myo data streaming.**
+
 ## Commands and Responses
 
 Based on this packet structure, there are two types of serial packets used in the MyoBridge serial protocol.
