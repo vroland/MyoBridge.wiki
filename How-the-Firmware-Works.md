@@ -13,7 +13,7 @@ The diagram below shows how the firmware normally runs. Note that the system sta
 
 ## Serial Communication
 
-There is an extra page for the serial communication protocol.
+There is an extra page for the [serial communication protocol](Serial Protocol).
 
 ## GATT discovery
 
