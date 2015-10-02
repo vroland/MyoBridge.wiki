@@ -7,7 +7,7 @@ However, if you want to modify either the firmware or the library, you will prob
 
 Because the communication between Bluetooth module and host device (Arduino) is often based on software serial, meaning it does not use a physical UART port, but still requires high baud rates for streaming the incoming sensor data, the data is not just sent as binary information.
 
-Instead, commands, responses and data are packed into packages. Each packages starts with the ASCII letter `P`, followed by the length of the package (one byte). This length indicates, how many bytes of data follow now. The package ends with the letter `E`. A package containing 5 data bytes, for example, would look like this (<5> is the unsigned byte 0x05, not the ASCII character):
+Instead, commands, responses and data are packed into packages. Each packages starts with the ASCII letter `P`, followed by the length of the package (one byte). This length indicates, how many bytes of data follow now. The package ends with the letter `E`. A package containing 5 data bytes, for example, would look like this (\<5\> is the unsigned byte 0x05, not the ASCII character):
 
 ```
 P<5>HELLOE
