@@ -28,7 +28,7 @@ nickswalkers page showing the HM-10 pinout [(https://github.com/nickswalker/ble-
 ### Connecting to CC Debugger
 
 Connect the soldered wires to the cc debugger as discribed in the [CC Debugger User's Guide] (http://www.ti.com/lit/ug/swru197h/swru197h.pdf) on page 8.
-Here is an image showing this for the HM-10 (image from http://hackersome.com/p/rampadc/cc2540-hidKbdM](http://hackersome.com/p/rampadc/cc2540-hidKbdM) ):
+Here is an image showing this for the HM-10 (image from [http://hackersome.com/p/rampadc/cc2540-hidKbdM](http://hackersome.com/p/rampadc/cc2540-hidKbdM) ):
 
 ![] (images/wiki/cc_debug_wire.png)
 
