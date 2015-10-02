@@ -3,7 +3,7 @@
 ## API Documentation
 
 For a documentation of the complete library API please use the source documentataion. This page discribes some features of the MyoBridge Library in detail.
- * [MyoBridge Arduino Library Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/Arduino/libraries/MyoBridge/Documentation/html/index.html)
+ * [MyoBridge Arduino Library Source Documentation](https://htmlpreview.github.com/?https://github.com/vroland/MyoBridge/blob/master/Arduino/libraries/MyoBridge/extras/Documentation/html/index.html)
 
 ## The Connection Status Callback
 
