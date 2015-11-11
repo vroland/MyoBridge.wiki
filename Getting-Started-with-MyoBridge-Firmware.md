@@ -13,7 +13,7 @@ your pin setup.
 Things you need: 
 
  * HM-11 or other compatible BLE module
- * CC Debugger, but there seem to be implementations of the debug protocol for Arduino around (not tested).
+ * CC Debugger or https://github.com/RedBearLab/CCLoader (Used by eric_castro https://developer.thalmic.com/forums/topic/2707/?page=1)
  * Soldering equipment, breadbord is probably useful.
  
 ### Wiring the HM-11 Module
