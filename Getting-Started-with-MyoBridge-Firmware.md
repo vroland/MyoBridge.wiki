@@ -30,7 +30,7 @@ nickswalkers page showing the HM-10 pinout [(https://github.com/nickswalker/ble-
 Connect the soldered wires to the cc debugger as discribed in the [CC Debugger User's Guide] (http://www.ti.com/lit/ug/swru197h/swru197h.pdf) on page 8.
 Here is an image showing this for the HM-10 (image from [http://hackersome.com/p/rampadc/cc2540-hidKbdM](http://hackersome.com/p/rampadc/cc2540-hidKbdM) ):
 
-![] (images/wiki/cc_debug_wire.png)
+![](images/wiki/cc_debug_wire.png)
 
 After a reset the CC Debugger LED should be green. Your can now proceed flashing the firmware.
 
@@ -57,5 +57,5 @@ Now you have to connect the HM-11/MyoBridge Module to your Arduino. You need to 
 
 The hardware setup should look like this (The HM-11 IC is pinwise equivalent to the back side of the real module, with the antenna facing upwards):
 
- ![] (images/wiki/simple_hw_setup.png)
+ ![](images/wiki/simple_hw_setup.png)
  
